@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fields of Mistria</string>
+    <string name="launcher_subtitle">Android Compatibility Port v%1$s · Clean-Room Cranelift Lazy JIT (GLES 3.0)</string>
+    <string name="launcher_subtitle_aot">Android Compatibility Port v%1$s · ARM64 AOT + Lazy JIT (GLES 3.0)</string>
+
+    <string name="status_ready">Game files ready (%1$s)\nJIT cache: %2$.1f MB · Saves: %3$s</string>
+    <string name="status_missing">Game files not imported yet.\nImport your own Linux x86-64 copy of Fields of Mistria (folder or .zip archive) containing FieldsOfMistria, assets.zip, Maybe.toml, libfmod.so.14, and libfmodstudio.so.14.</string>
+
+    <string name="btn_play">Play</string>
+    <string name="btn_import_folder">Import Folder</string>
+    <string name="btn_import_zip">Import ZIP</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="section_graphics">Graphics &amp; Performance</string>
+    <string name="res_720p">1280×720 (Recommended — Crisp Pixel Art)</string>
+    <string name="res_900p">1600×900 (High)</string>
+    <string name="res_native">Native Display Resolution</string>
+    <string name="res_540p">960×540 (Performance / Low-End)</string>
+
+    <string name="section_fps">Frame Rate Limit</string>
+    <string name="fps_60">60 FPS (Default)</string>
+    <string name="fps_30">30 FPS (Battery Saver)</string>
+    <string name="fps_uncapped">Uncapped</string>
+
+    <string name="section_controls">Touch Controls</string>
+    <string name="touch_auto">Auto (Hide when gamepad is used)</string>
+    <string name="touch_on">Always On</string>
+    <string name="touch_off">Off (Touchscreen click &amp; external gamepad only)</string>
+
+    <string name="section_saves_cache">Saves &amp; Cache</string>
+    <string name="btn_export_saves">Export Saves (.zip)</string>
+    <string name="btn_import_saves">Import Saves (.zip)</string>
+    <string name="btn_clear_cache">Clear JIT Cache (%1$.1f MB)</string>
+    <string name="msg_cache_cleared">JIT cache cleared. Code will recompile cleanly on next launch.</string>
+    <string name="msg_saves_exported">Saves exported (%1$d files).</string>
+    <string name="msg_saves_imported">Saves imported (%1$d files).</string>
+    <string name="msg_no_saves">No save files found yet. Launch the game and create a save first.</string>
+    <string name="err_saves_failed">Save backup operation failed: %1$s</string>
+
+    <string name="section_diagnostics">Diagnostics &amp; Bug Reports</string>
+    <string name="btn_copy_log">Copy Log</string>
+    <string name="btn_export_log">Export Log (GitHub)</string>
+    <string name="msg_log_copied">Diagnostic log copied to clipboard.</string>
+    <string name="msg_log_exported">Diagnostic log exported for GitHub.</string>
+    <string name="err_log_export_failed">Log export failed: %1$s</string>
+
+    <string name="hint_path">Storage: %1$s\nSaves folder: %2$s (accessible without root)</string>
+    <string name="hint_controls">Tip: Tap anywhere outside the overlay buttons to click menus directly. Bluetooth/USB controllers work natively via SDL3; press Android Back for Pause/Escape.</string>
+
+    <!-- Importer progress & errors -->
+    <string name="import_scanning">Scanning game files…</string>
+    <string name="import_staging_zip">Preparing ZIP archive…</string>
+    <string name="import_progress">Importing %1$s — %2$d%% (%3$.1f MB/s)</string>
+    <string name="import_done">Import complete (%1$d files, %2$.2f GB). Tap Play to start!</string>
+    <string name="import_cancelled">Import cancelled.</string>
+    <string name="import_failed">Import failed: %1$s</string>
+    <string name="import_err_missing">Could not find FieldsOfMistria + assets.zip + libfmod.so.14 + libfmodstudio.so.14 in the selected folder or archive. Make sure you select the Linux x86-64 version of Fields of Mistria.</string>
+    <string name="import_err_not_elf">%1$s is not a valid Linux x86-64 ELF64 binary. Windows (.exe) builds are not supported; please import the Linux x86-64 version.</string>
+    <string name="import_err_space">Not enough free storage (need %1$.2f GB, available %2$.2f GB).</string>
+    <string name="import_err_zip_invalid">Invalid or unsupported ZIP archive: %1$s</string>
+
+    <!-- Touch overlay labels -->
+    <string name="touch_use">USE</string>
+    <string name="touch_act">ACT</string>
+    <string name="touch_jump">JMP</string>
+    <string name="touch_alt">ALT</string>
+    <string name="touch_spell">SPL</string>
+    <string name="touch_prev">&lt;</string>
+    <string name="touch_next">&gt;</string>
+    <string name="touch_row">ROW</string>
+    <string name="touch_map">MAP</string>
+    <string name="touch_menu">MENU</string>
+</resources>

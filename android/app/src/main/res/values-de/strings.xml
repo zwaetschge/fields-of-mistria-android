@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fields of Mistria</string>
+    <string name="launcher_subtitle">Android-Kompatibilitätsport v%1$s · Clean-Room Cranelift Lazy JIT (GLES 3.0)</string>
+    <string name="launcher_subtitle_aot">Android-Kompatibilitätsport v%1$s · ARM64 AOT + Lazy JIT (GLES 3.0)</string>
+
+    <string name="status_ready">Spieldateien bereit (%1$s)\nJIT-Cache: %2$.1f MB · Spielstände: %3$s</string>
+    <string name="status_missing">Spieldateien noch nicht importiert.\nImportiere deine eigene Linux-x86-64-Kopie von Fields of Mistria (Ordner oder .zip-Archiv) mit FieldsOfMistria, assets.zip, Maybe.toml, libfmod.so.14 und libfmodstudio.so.14.</string>
+
+    <string name="btn_play">Spielen</string>
+    <string name="btn_import_folder">Ordner importieren</string>
+    <string name="btn_import_zip">ZIP importieren</string>
+    <string name="btn_cancel">Abbrechen</string>
+
+    <string name="section_graphics">Grafik &amp; Leistung</string>
+    <string name="res_720p">1280×720 (Empfohlen — scharfe Pixelgrafik)</string>
+    <string name="res_900p">1600×900 (Hoch)</string>
+    <string name="res_native">Native Display-Auflösung</string>
+    <string name="res_540p">960×540 (Leistung / schwächere Geräte)</string>
+
+    <string name="section_fps">Bildraten-Limit (FPS)</string>
+    <string name="fps_60">60 FPS (Standard)</string>
+    <string name="fps_30">30 FPS (Akku sparen)</string>
+    <string name="fps_uncapped">Unbegrenzt</string>
+
+    <string name="section_controls">Touch-Steuerung</string>
+    <string name="touch_auto">Auto (Ausblenden bei Gamepad-Eingabe)</string>
+    <string name="touch_on">Immer ein</string>
+    <string name="touch_off">Aus (nur direktes Antippen &amp; externer Controller)</string>
+
+    <string name="section_saves_cache">Spielstände &amp; Cache</string>
+    <string name="btn_export_saves">Spielstände exportieren (.zip)</string>
+    <string name="btn_import_saves">Spielstände importieren (.zip)</string>
+    <string name="btn_clear_cache">JIT-Cache leeren (%1$.1f MB)</string>
+    <string name="msg_cache_cleared">JIT-Cache geleert. Der Code wird beim nächsten Start neu kompiliert.</string>
+    <string name="msg_saves_exported">Spielstände exportiert (%1$d Dateien).</string>
+    <string name="msg_saves_imported">Spielstände importiert (%1$d Dateien).</string>
+    <string name="msg_no_saves">Noch keine Spielstände vorhanden. Starte das Spiel zuerst und speichere einmal.</string>
+    <string name="err_saves_failed">Spielstand-Aktion fehlgeschlagen: %1$s</string>
+
+    <string name="section_diagnostics">Diagnose &amp; Fehlerberichte</string>
+    <string name="btn_copy_log">Log kopieren</string>
+    <string name="btn_export_log">Log für GitHub exportieren</string>
+    <string name="msg_log_copied">Diagnose-Log in die Zwischenablage kopiert.</string>
+    <string name="msg_log_exported">Diagnose-Log für GitHub exportiert.</string>
+    <string name="err_log_export_failed">Log-Export fehlgeschlagen: %1$s</string>
+
+    <string name="hint_path">Speicher: %1$s\nSpielstände: %2$s (ohne Root erreichbar)</string>
+    <string name="hint_controls">Tipp: Tippe außerhalb der Overlay-Tasten direkt auf Menüs. Bluetooth-/USB-Controller funktionieren nativ über SDL3; Android-Zurück entspricht Pause/Escape.</string>
+
+    <!-- Importer progress & errors -->
+    <string name="import_scanning">Durchsuche Spieldateien…</string>
+    <string name="import_staging_zip">Bereite ZIP-Archiv vor…</string>
+    <string name="import_progress">Importiere %1$s — %2$d%% (%3$.1f MB/s)</string>
+    <string name="import_done">Import abgeschlossen (%1$d Dateien, %2$.2f GB). Tippe auf Spielen!</string>
+    <string name="import_cancelled">Import abgebrochen.</string>
+    <string name="import_failed">Import fehlgeschlagen: %1$s</string>
+    <string name="import_err_missing">FieldsOfMistria + assets.zip + libfmod.so.14 + libfmodstudio.so.14 wurden im gewählten Ordner oder Archiv nicht gefunden. Bitte wähle die Linux-x86-64-Version von Fields of Mistria.</string>
+    <string name="import_err_not_elf">%1$s ist keine gültige Linux-x86-64-ELF64-Datei. Windows-Builds (.exe) werden nicht unterstützt; bitte die Linux-x86-64-Version importieren.</string>
+    <string name="import_err_space">Nicht genügend freier Speicher (benötigt %1$.2f GB, verfügbar %2$.2f GB).</string>
+    <string name="import_err_zip_invalid">Ungültiges oder nicht unterstütztes ZIP-Archiv: %1$s</string>
+
+    <!-- Touch overlay labels -->
+    <string name="touch_use">WERK</string>
+    <string name="touch_act">AKT</string>
+    <string name="touch_jump">SPR</string>
+    <string name="touch_alt">ALT</string>
+    <string name="touch_spell">MAG</string>
+    <string name="touch_prev">&lt;</string>
+    <string name="touch_next">&gt;</string>
+    <string name="touch_row">ZEILE</string>
+    <string name="touch_map">KARTE</string>
+    <string name="touch_menu">MENÜ</string>
+</resources>

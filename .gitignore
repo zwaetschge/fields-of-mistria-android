@@ -1,0 +1,39 @@
+# Build outputs and temporary artifacts (never commit)
+build/
+work/
+out/
+third_party/
+jit/target/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/aot/
+android/app/src/main/jniLibs/
+android/local.properties
+
+# Binaries, packages, signing keys, and user game assets
+*.apk
+*.apk.idsig
+*.aab
+*.so
+*.so.*
+*.a
+*.o
+*.bin
+*.keystore
+*.jks
+*.zip
+*.bank
+*.sav
+*.toml
+!jit/Cargo.toml
+!Maybe.example.toml
+FieldsOfMistria
+Maybe.toml
+open-source-licenses.html
+
+# Logs & OS junk
+*.log
+.DS_Store
+__pycache__/
+*.pyc
