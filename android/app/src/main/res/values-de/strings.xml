@@ -55,7 +55,7 @@
     <string name="import_done">Import abgeschlossen (%1$d Dateien, %2$.2f GB). Tippe auf Spielen!</string>
     <string name="import_cancelled">Import abgebrochen.</string>
     <string name="import_failed">Import fehlgeschlagen: %1$s</string>
-    <string name="import_err_missing">FieldsOfMistria + assets.zip + libfmod.so.14 + libfmodstudio.so.14 wurden im gewählten Ordner oder Archiv nicht gefunden. Bitte wähle die Linux-x86-64-Version von Fields of Mistria.</string>
+    <string name="import_err_missing">FieldsOfMistria + assets.zip + Maybe.toml + libfmod.so.14 + libfmodstudio.so.14 wurden im gewählten Ordner oder Archiv nicht gefunden. Bitte wähle die Linux-x86-64-Version von Fields of Mistria.</string>
     <string name="import_err_not_elf">%1$s ist keine gültige Linux-x86-64-ELF64-Datei. Windows-Builds (.exe) werden nicht unterstützt; bitte die Linux-x86-64-Version importieren.</string>
     <string name="import_err_space">Nicht genügend freier Speicher (benötigt %1$.2f GB, verfügbar %2$.2f GB).</string>
     <string name="import_err_zip_invalid">Ungültiges oder nicht unterstütztes ZIP-Archiv: %1$s</string>

@@ -82,6 +82,7 @@ final class GameImporter {
     static boolean installed(File dir) {
         if (dir == null || !dir.isDirectory()) return false;
         return new File(dir, "FieldsOfMistria").isFile()
+                && new File(dir, "Maybe.toml").isFile() && new File(dir, "Maybe.toml").length() > 0
                 && new File(dir, "assets.zip").isFile()
                 && new File(dir, "libfmod.so.14").isFile()
                 && new File(dir, "libfmodstudio.so.14").isFile();
@@ -194,8 +195,7 @@ final class GameImporter {
 
             Set<String> foundNames = new HashSet<>();
             for (Doc d : files) foundNames.add(d.name);
-            if (!foundNames.contains("FieldsOfMistria") || !foundNames.contains("assets.zip")
-                    || !foundNames.contains("libfmod.so.14") || !foundNames.contains("libfmodstudio.so.14")) {
+            if (!foundNames.containsAll(WANTED_FILES)) {
                 return new Result(false, ctx.getString(R.string.import_err_missing));
             }
 
@@ -429,8 +429,7 @@ final class GameImporter {
         List<ZEntry> es = readZipCentralDir(ch);
         Set<String> found = new HashSet<>();
         for (ZEntry e : es) found.add(e.baseName);
-        if (!found.contains("FieldsOfMistria") || !found.contains("assets.zip")
-                || !found.contains("libfmod.so.14") || !found.contains("libfmodstudio.so.14")) {
+        if (!found.containsAll(WANTED_FILES)) {
             return new Result(false, ctx.getString(R.string.import_err_missing));
         }
 
